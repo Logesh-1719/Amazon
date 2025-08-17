@@ -1,0 +1,2 @@
+Amazon utilizes several methods for user authentication and managing profiles. These include Login with Amazon, which allows users to sign in to third-party apps and websites using their Amazon credentials, and Amazon Cognito, a service for user authentication and authorization in applications and websites. Additionally, Amazon offers features like 2-Step Verification (also known as Two-Factor Authentication or 2FA) and passkeys to enhance account security. 
+
